@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-Lang Captions</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 14px 16px;
+      width: 340px;
+      max-height: 520px;
+      overflow-y: auto;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 14px;
+      color: #f1f1f1;
+      background: #181818;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    #status {
+      margin: 0 0 12px;
+      font-size: 12px;
+      color: #aaa;
+      line-height: 1.4;
+    }
+
+    #status.error {
+      color: #f88;
+    }
+
+    fieldset {
+      margin: 0;
+      padding: 0;
+      border: none;
+    }
+
+    legend {
+      font-size: 12px;
+      font-weight: 600;
+      color: #ccc;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    #language-list label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 0;
+      cursor: pointer;
+      user-select: none;
+      line-height: 1.35;
+    }
+
+    #language-list label:hover {
+      color: #fff;
+    }
+
+    .lang-meta {
+      font-size: 11px;
+      color: #888;
+    }
+
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      accent-color: #3ea6ff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Multi-Lang Captions</h1>
+  <p id="status">Loading…</p>
+  <fieldset>
+    <legend>Languages</legend>
+    <div id="language-list"></div>
+  </fieldset>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "vh26-yt-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "transcript": "node fetch-transcript.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "YouTube transcript API for multi-language captions extension",
+  "dependencies": {
+    "express": "^5.2.1",
+    "yt-caption-kit": "^1.0.0"
+  }
+}

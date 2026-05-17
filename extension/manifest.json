@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Multi-Lang Captions",
+  "version": "1.0.0",
+  "description": "Display synchronized multi-language subtitles below the YouTube player.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Multi-Lang Captions"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
